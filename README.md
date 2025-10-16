@@ -1,36 +1,97 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📖 Revista Digital - 61 Aniversario I.E. Hortencia Pardo Mancebo
 
-## Getting Started
+![Next.js](https://img.shields.io/badge/Next.js-15.5.5-black)
+![React](https://img.shields.io/badge/React-19-blue)
+![Tailwind](https://img.shields.io/badge/Tailwind-3.4-38bdf8)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6)
 
-First, run the development server:
+Revista digital interactiva conmemorativa del **61 aniversario** de la Institución Educativa Hortencia Pardo Mancebo de Chala, Caravelí, Arequipa, Perú.
+
+## 🚀 Inicio Rápido
 
 ```bash
+# Instalar dependencias
+npm install
+
+# Ejecutar en modo desarrollo
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abre [http://localhost:3000](http://localhost:3000) en tu navegador.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📁 Estructura del Proyecto
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+magazine-hortencia/
+├── public/images/          # Imágenes de la revista
+├── src/app/
+│   ├── components/
+│   │   └── Magazine.tsx    # Componente principal
+│   ├── globals.css         # Estilos globales
+│   ├── layout.tsx          # Layout de Next.js
+│   └── page.tsx           # Página principal
+└── INSTRUCCIONES.md       # Guía detallada
+```
 
-## Learn More
+## 🎨 Características
 
-To learn more about Next.js, take a look at the following resources:
+- ✅ 14 páginas interactivas
+- ✅ Navegación con teclado (← → ↑ ↓)
+- ✅ Diseño responsive (móvil y desktop)
+- ✅ Imágenes optimizadas con Next.js
+- ✅ Animaciones suaves con Tailwind CSS
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📚 Documentación Completa
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Ver [INSTRUCCIONES.md](./INSTRUCCIONES.md) para:
+- Pasos detallados de instalación
+- Configuración de Tailwind CSS v3
+- Guía de personalización
+- Opciones de despliegue
 
-## Deploy on Vercel
+## 🛠️ Comandos
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+npm run dev      # Servidor de desarrollo
+npm run build    # Build de producción
+npm start        # Ejecutar producción
+npm run lint     # Ejecutar linter
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🌐 Despliegue
+
+### Vercel (Recomendado)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new)
+
+```bash
+vercel
+```
+
+## 📸 Vista Previa
+
+La revista incluye:
+1. Portada conmemorativa
+2. Torta de aniversario
+3. Instalaciones del colegio
+4. Actividades deportivas
+5. Graduados
+6. Arte y cultura
+7. Y más...
+
+## 🎯 Tecnologías
+
+- **Framework**: Next.js 15.5.5 con Turbopack
+- **UI**: React 19
+- **Estilos**: Tailwind CSS v3
+- **Lenguaje**: TypeScript
+
+## 📞 Contacto
+
+I.E. Hortencia Pardo Mancebo
+Chala, Caravelí - Arequipa, Perú
+
+---
+
+**🎉 ¡Celebrando 61 años de excelencia educativa! 🎉**
+
+#61AñosHPM #OrgulloHortenciapardino #EducaciónChala
